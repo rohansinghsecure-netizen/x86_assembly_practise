@@ -28,6 +28,10 @@ Read some code
     mov   ebx,ecx
     mov   ah,bl
 
+    EAX=00005BEF
+    EBX = 5151BEEF
+    ECX = 5151BEEF
+
 
 1.  The initial value of eax is 0x1. What is the value of eax after running the
     following instructions?
@@ -35,6 +39,8 @@ Read some code
     add   eax,1
     add   eax,eax
     add   eax,eax
+
+    eax = 00000000
 
 
 2.  The initial value of eax is 0x5. What is the value of eax after running the
@@ -45,6 +51,9 @@ Read some code
     add   ecx,eax
     add   ecx,3h
     mov   eax,ecx
+
+
+    eax=0x12
 
 
 3.  What does the following piece of code does? Assume that the input of this

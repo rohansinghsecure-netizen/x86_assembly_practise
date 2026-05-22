@@ -64,3 +64,8 @@ g2:
 	call	[ExitProcess]
 
 include 'training.inc'
+
+
+;So this program is bascially 
+;takes 4 numbers then adds the first 2 and the last 2 numbers and subtract from each other and 
+;then check wether the result is 0 or not if it is 0 then the sum was equal else the sum was not equal

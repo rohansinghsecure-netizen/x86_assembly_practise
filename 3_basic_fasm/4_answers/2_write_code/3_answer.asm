@@ -1,30 +1,30 @@
 ; 	3.  Write a program that receives two numbers a,b as input, and outputs the
 ;		remainder of dividing a by b.
 
+
 format PE console
 entry start
 
-include 'win32a.inc' 
-
-; ===============================================
+include 'win32a.inc'
 section '.text' code readable executable
 
+
 start:
-    ; Your program begins here:
-    call    read_hex    
-	mov		ebx, eax	; store a temporarily in ebx
-    call    read_hex    
-	mov		ecx, eax	; store b temporarily in ecx
-	mov		eax, ebx	; move a to eax
-	mov		edx, 0		; set edx to 0, since it is used in 32bit division
-	div		ecx
-	mov		eax, edx	; move the remainder to eax for ouput
+	call read_hex ;Read a number and store it in eax
+	mov edx,eax; Move the first number to edx for later use
 
-    call    print_eax   
+	call read_hex ;Read a number and store it in eax
+	mov ebx,eax; Move the second number to ebx for later use
 
-  	; Exit the process:
-	push	0
-	call	[ExitProcess]
+	;Now perform division: a / b, remainder in edx
+	mov eax, edx  ; dividend in eax
+	xor edx, edx  ; clear edx for 64-bit dividend
+	idiv ebx      ; divide edx:eax by ebx, remainder in edx
+	mov eax, edx  ; move remainder to eax for output
+
+	call print_eax ;Print the remainder
+
+	push 0
+	call [ExitProcess]
 
 include 'training.inc'
-

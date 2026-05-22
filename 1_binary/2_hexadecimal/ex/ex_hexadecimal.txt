@@ -22,15 +22,15 @@ exercises, make sure that you do them with a pen and a paper.
 
 0.  Convert the following numbers to binary:
 
-  0.0   0xD = {?}_2
+  0.0   0xD = {1101}_2 
   
-  0.1   0xF = {?}_2
+  0.1   0xF = {1111}_2
 
-  0.2   0x3A = {?}_2
+  0.2   0x3A = {00111010}_2
 
-  0.3   0x4532 = {?}_2
+  0.3   0x4532 = {0100 0101 0011 0010}_2
 
-  0.4   0x9A9B = {?}_2
+  0.4   0x9A9B = {1001 1010 1001 1011}_2
 
 
 1. Convert the following binary numbers to base 16:

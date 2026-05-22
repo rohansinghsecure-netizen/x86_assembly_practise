@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build FASM",
+      "type": "shell",
+      "command": "${config:fasm.assemblerPath}\\fasm.exe",
+      "args": [
+        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.asm",
+        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.exe"
+      ],
+      "group": "build",
+      "problemMatcher": [],
+      "options": {
+        "env": {
+          "FASM": "${config:fasm.assemblerPath}",
+          "INCLUDE": "${workspaceFolder}\\..\\..\\..\\include;${config:fasm.includePath};${config:fasm.assemblerPath}\\INCLUDE"
+        }
+      }
+    }
+    ,
+    {
+      "label": "Push To GitHub",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-NoProfile","-ExecutionPolicy","Bypass","-File","${workspaceFolder}\\push_to_github.ps1"],
+      "group": "none",
+      "problemMatcher": []
+    }
+  ],
+  "activeFilePath": "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.asm",
+  "executionFilePath": "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.exe",
+  "debuggerFilePath": ""
+}

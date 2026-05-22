@@ -1,0 +1,25 @@
+{
+    "fasm.assemblerPath": "C:\\fasmw",
+    "fasm.includePath": "C:\\fasmw\\include",
+    "github.copilot.enable": false,
+    "github.copilot.inlineSuggest.enable": false,
+    "[rocket-mvbasic]": {
+        "editor.codeLens": false
+    },
+    "files.associations": {
+        "ThisDocument": "vba",
+        "UserForm*": "vba",
+        "Module*": "vba",
+        "Class*": "vba",
+        "**/.rmv/config/*.json": "jsonc"
+    },
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/.rmv/catalog/**": true,
+        "*/_*": false
+    }
+}

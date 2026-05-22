@@ -4,28 +4,29 @@
 format PE console
 entry start
 
-include 'win32a.inc' 
-
-; ===============================================
+include 'win32a.inc'
 section '.text' code readable executable
 
 start:
-    ; Your program begins here:
-    call    read_hex    
-	mov		ebx, eax
-	inc 	eax 		; x+1
-    call    print_eax   
-	
-	mov 	eax, ebx	
-	mul		eax			; x^2
-    call    print_eax   
+	call read_hex;
+	mov ebx, eax; Store the input number in ebx for later use
 
-	mul		ebx			; x^3
-    call    print_eax   
+	; Calculate x + 1
+	mov eax, ebx; Move x to eax
+	add eax, 1; Calculate x + 1
+	call print_eax; Print x + 1
 
-  	; Exit the process:
-	push	0
-	call	[ExitProcess]
+	; Calculate x^2
+	mov eax, ebx; Move x to eax
+	mul ebx; Calculate x * x (x^2)
+	call print_eax; Print x^2
 
+	; Calculate x^3
+	mov eax, ebx; Move x to eax
+	mul ebx; Calculate x * x (x^2)
+	mul ebx; Calculate x^2 * x (x^3)
+	call print_eax; Print x^3
+
+	push 0
+	call [ExitProcess]
 include 'training.inc'
-

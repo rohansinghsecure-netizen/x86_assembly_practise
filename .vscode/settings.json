@@ -1,0 +1,43 @@
+{
+  "workbench.colorTheme": "Kimbie Dark",
+  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+  "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": false,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 22,
+  "editor.minimap.enabled": false,
+  "editor.renderLineHighlight": "all",
+  "editor.rulers": [80, 120],
+  "editor.stickyScroll.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.scrollBeyondLastLine": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.pinnedTabsOnSeparateRow": true,
+  "explorer.compactFolders": false,
+  "breadcrumbs.enabled": true,
+  "files.associations": {
+    "ThisDocument": "vba",
+    "UserForm*": "vba",
+    "Module*": "vba",
+    "Class*": "vba",
+    "*.asm": "fasm",
+    "*.inc": "fasm",
+    "**/.rmv/config/*.json": "jsonc"
+  },
+  "terminal.integrated.fontFamily": "'JetBrains Mono', 'Cascadia Mono', Consolas, monospace",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.cwd": "${fileDirname}",
+  "[rocket-mvbasic]": {
+    "editor.codeLens": false
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/.rmv/catalog/**": true,
+    "*/_*": false
+  }
+}

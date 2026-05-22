@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="79ef7b5d-0a4b-46a4-ad62-7f9c2a726b42" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/0.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../1_binary/2_hexadecimal/ex/ex_hexadecimal.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../1_binary/2_hexadecimal/ex/ex_hexadecimal.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2_x86_architecture/2_first_instructions/ex/ex_first_instructions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2_x86_architecture/2_first_instructions/ex/ex_first_instructions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4_answers/2_write_code/0_answer.asm" beforeDir="false" afterPath="$PROJECT_DIR$/../../4_answers/2_write_code/0_answer.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4_answers/2_write_code/1_answer.asm" beforeDir="false" afterPath="$PROJECT_DIR$/../../4_answers/2_write_code/1_answer.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4_answers/2_write_code/2_answer.asm" beforeDir="false" afterPath="$PROJECT_DIR$/../../4_answers/2_write_code/2_answer.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4_answers/2_write_code/3_answer.asm" beforeDir="false" afterPath="$PROJECT_DIR$/../../4_answers/2_write_code/3_answer.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../4_basic_assembly/0_branching/2_basic_conditional_branching/ex/1_read_code/1_pairing.asm" beforeDir="false" afterPath="$PROJECT_DIR$/../../../4_basic_assembly/0_branching/2_basic_conditional_branching/ex/1_read_code/1_pairing.asm" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="exskCTaw" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3E4Kn7s4pqW4LLBZbqrRE3RliJ3" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.first.attach.projects": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="79ef7b5d-0a4b-46a4-ad62-7f9c2a726b42" name="Changes" comment="" />
+      <created>1779432567637</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779432567637</updated>
+      <workItem from="1779432569561" duration="115000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
