@@ -6,10 +6,27 @@
       "type": "shell",
       "command": "${config:fasm.assemblerPath}\\fasm.exe",
       "args": [
-        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.asm",
-        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\0.exe"
+        "${file}",
+        "${fileDirname}\\${fileBasenameNoExtension}.exe"
       ],
       "group": "build",
+      "problemMatcher": [],
+      "options": {
+        "env": {
+          "FASM": "${config:fasm.assemblerPath}",
+          "INCLUDE": "${workspaceFolder}\\..\\..\\..\\include;${config:fasm.includePath};${config:fasm.assemblerPath}\\INCLUDE"
+        }
+      }
+    },
+    {
+      "label": "Build 1.asm",
+      "type": "shell",
+      "command": "${config:fasm.assemblerPath}\\fasm.exe",
+      "args": [
+        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\1.asm",
+        "c:\\Users\\Development\\Documents\\asm_prog_ex\\3_basic_fasm\\4_exercises\\2_write_code\\1.exe"
+      ],
+      "group": "none",
       "problemMatcher": [],
       "options": {
         "env": {
@@ -24,6 +41,32 @@
       "type": "shell",
       "command": "powershell",
       "args": ["-NoProfile","-ExecutionPolicy","Bypass","-File","${workspaceFolder}\\push_to_github.ps1"],
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Delete 0.exe",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c","del","/f","0.exe"],
+      "group": "none",
+      "problemMatcher": []
+    }
+    ,
+    {
+      "label": "Check 0.exe process",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c","tasklist","/FI","IMAGENAME eq 0.exe"],
+      "group": "none",
+      "problemMatcher": []
+    }
+    ,
+    {
+      "label": "Kill 0.exe",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c","taskkill","/F","/IM","0.exe"],
       "group": "none",
       "problemMatcher": []
     }
